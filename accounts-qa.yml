@@ -3,7 +3,7 @@ build:
   version: 4.0
 
 accounts:
-  message: "Welcome to EazyBankss accounts related QA APIs "
+  message: "Welcome to EazyBankss accounts related Quality Assurance APIs "
   contactDetails:
     name: "Neethu Bhat - Developer"
     email: "{cipher}7b15b787088b692214ad78cb405b7745a50d20fe17e2042f372a14d6b13871b870f20fcf3d307c44a2e38b48c290b802"
