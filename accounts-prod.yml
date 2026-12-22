@@ -1,0 +1,11 @@
+build:
+  version: 2.0
+
+accounts:
+  message: "Welcome to EazyBank accounts related PROD APIs "
+  contactDetails:
+    name: "Nitu - Developer"
+    email: "nitu@eazybank.com"
+  onCallSupport:
+    - (555) 555-1234
+    - (555) 523-1345
